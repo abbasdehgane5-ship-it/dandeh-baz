@@ -9,6 +9,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@500;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("DANDEH BAZ Ready"))
+      .catch(error => console.error(error));
+  });
+}
+</script>
 html,body{margin:0;height:100%;overflow:hidden;background:#14322c;color:#fff;font-family:Vazirmatn,Tahoma,sans-serif;user-select:none;-webkit-user-select:none}
 canvas{display:block;position:fixed;inset:0;touch-action:none}
 #hud{position:fixed;top:env(safe-area-inset-top,0);left:0;right:0;display:flex;justify-content:space-around;padding:10px;font-weight:900;text-shadow:0 1px 4px #000}
