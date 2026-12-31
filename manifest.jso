@@ -1,0 +1,13 @@
+{
+  "background_color": "#000000",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "DANDEH BAZ",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "DANDEH",
+  "start_url": "/",
+  "theme_color": "#0d2b25",
+  "id": "dandeh-baz",
+  "description": "A realistic Iranian driving game featuring cars and scenic roads."
+}
